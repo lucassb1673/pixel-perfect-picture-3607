@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application structure
+- Keep studio identity, contacts, commercial conditions and metadata in the shared configuration module so replacements remain consistent across pages.
+- Use browser-only project configuration and explicit fictional demonstration routes; no backend is needed for a brief sent through WhatsApp.
+- Keep each demonstration's identity and interactions separate from the shared studio shell so each segment has a genuinely distinct experience.
+- Analytics accepts only named events and UTM attribution, never form answers, and remains disabled until a provider is configured.
