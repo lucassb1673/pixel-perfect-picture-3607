@@ -12,7 +12,7 @@ import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 export default defineConfig({
   // GitHub Pages serves this project below /<repository-name>/.
   vite: {
-    base: process.env.GITHUB_ACTIONS ? "/pixel-perfect-picture-3607/" : "/",
+    base: process.env['GITHUB_ACTIONS'] ? "/pixel-perfect-picture-3607/" : "/",
   },
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
