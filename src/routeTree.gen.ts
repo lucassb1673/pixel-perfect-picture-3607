@@ -10,33 +10,154 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as BeneficiosRouteImport } from './routes/beneficios'
+import { Route as ComoFuncionaRouteImport } from './routes/como-funciona'
+import { Route as CriarSiteRouteImport } from './routes/criar-site'
+import { Route as PerguntasFrequentesRouteImport } from './routes/perguntas-frequentes'
+import { Route as PrivacidadeRouteImport } from './routes/privacidade'
+import { Route as ProjetosRouteImport } from './routes/projetos'
+import { Route as DemoArquiteturaRouteImport } from './routes/demo/arquitetura'
+import { Route as DemoBarbeariaRouteImport } from './routes/demo/barbearia'
+import { Route as DemoGastronomiaRouteImport } from './routes/demo/gastronomia'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BeneficiosRoute = BeneficiosRouteImport.update({
+  id: '/beneficios',
+  path: '/beneficios',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ComoFuncionaRoute = ComoFuncionaRouteImport.update({
+  id: '/como-funciona',
+  path: '/como-funciona',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CriarSiteRoute = CriarSiteRouteImport.update({
+  id: '/criar-site',
+  path: '/criar-site',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PerguntasFrequentesRoute = PerguntasFrequentesRouteImport.update({
+  id: '/perguntas-frequentes',
+  path: '/perguntas-frequentes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacidadeRoute = PrivacidadeRouteImport.update({
+  id: '/privacidade',
+  path: '/privacidade',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProjetosRoute = ProjetosRouteImport.update({
+  id: '/projetos',
+  path: '/projetos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemoArquiteturaRoute = DemoArquiteturaRouteImport.update({
+  id: '/demo/arquitetura',
+  path: '/demo/arquitetura',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemoBarbeariaRoute = DemoBarbeariaRouteImport.update({
+  id: '/demo/barbearia',
+  path: '/demo/barbearia',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemoGastronomiaRoute = DemoGastronomiaRouteImport.update({
+  id: '/demo/gastronomia',
+  path: '/demo/gastronomia',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/beneficios': typeof BeneficiosRoute
+  '/como-funciona': typeof ComoFuncionaRoute
+  '/criar-site': typeof CriarSiteRoute
+  '/perguntas-frequentes': typeof PerguntasFrequentesRoute
+  '/privacidade': typeof PrivacidadeRoute
+  '/projetos': typeof ProjetosRoute
+  '/demo/arquitetura': typeof DemoArquiteturaRoute
+  '/demo/barbearia': typeof DemoBarbeariaRoute
+  '/demo/gastronomia': typeof DemoGastronomiaRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/beneficios': typeof BeneficiosRoute
+  '/como-funciona': typeof ComoFuncionaRoute
+  '/criar-site': typeof CriarSiteRoute
+  '/perguntas-frequentes': typeof PerguntasFrequentesRoute
+  '/privacidade': typeof PrivacidadeRoute
+  '/projetos': typeof ProjetosRoute
+  '/demo/arquitetura': typeof DemoArquiteturaRoute
+  '/demo/barbearia': typeof DemoBarbeariaRoute
+  '/demo/gastronomia': typeof DemoGastronomiaRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/beneficios': typeof BeneficiosRoute
+  '/como-funciona': typeof ComoFuncionaRoute
+  '/criar-site': typeof CriarSiteRoute
+  '/perguntas-frequentes': typeof PerguntasFrequentesRoute
+  '/privacidade': typeof PrivacidadeRoute
+  '/projetos': typeof ProjetosRoute
+  '/demo/arquitetura': typeof DemoArquiteturaRoute
+  '/demo/barbearia': typeof DemoBarbeariaRoute
+  '/demo/gastronomia': typeof DemoGastronomiaRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/beneficios'
+    | '/como-funciona'
+    | '/criar-site'
+    | '/perguntas-frequentes'
+    | '/privacidade'
+    | '/projetos'
+    | '/demo/arquitetura'
+    | '/demo/barbearia'
+    | '/demo/gastronomia'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/beneficios'
+    | '/como-funciona'
+    | '/criar-site'
+    | '/perguntas-frequentes'
+    | '/privacidade'
+    | '/projetos'
+    | '/demo/arquitetura'
+    | '/demo/barbearia'
+    | '/demo/gastronomia'
+  id:
+    | '__root__'
+    | '/'
+    | '/beneficios'
+    | '/como-funciona'
+    | '/criar-site'
+    | '/perguntas-frequentes'
+    | '/privacidade'
+    | '/projetos'
+    | '/demo/arquitetura'
+    | '/demo/barbearia'
+    | '/demo/gastronomia'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  BeneficiosRoute: typeof BeneficiosRoute
+  ComoFuncionaRoute: typeof ComoFuncionaRoute
+  CriarSiteRoute: typeof CriarSiteRoute
+  PerguntasFrequentesRoute: typeof PerguntasFrequentesRoute
+  PrivacidadeRoute: typeof PrivacidadeRoute
+  ProjetosRoute: typeof ProjetosRoute
+  DemoArquiteturaRoute: typeof DemoArquiteturaRoute
+  DemoBarbeariaRoute: typeof DemoBarbeariaRoute
+  DemoGastronomiaRoute: typeof DemoGastronomiaRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +169,83 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/beneficios': {
+      id: '/beneficios'
+      path: '/beneficios'
+      fullPath: '/beneficios'
+      preLoaderRoute: typeof BeneficiosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/como-funciona': {
+      id: '/como-funciona'
+      path: '/como-funciona'
+      fullPath: '/como-funciona'
+      preLoaderRoute: typeof ComoFuncionaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/criar-site': {
+      id: '/criar-site'
+      path: '/criar-site'
+      fullPath: '/criar-site'
+      preLoaderRoute: typeof CriarSiteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/perguntas-frequentes': {
+      id: '/perguntas-frequentes'
+      path: '/perguntas-frequentes'
+      fullPath: '/perguntas-frequentes'
+      preLoaderRoute: typeof PerguntasFrequentesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacidade': {
+      id: '/privacidade'
+      path: '/privacidade'
+      fullPath: '/privacidade'
+      preLoaderRoute: typeof PrivacidadeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/projetos': {
+      id: '/projetos'
+      path: '/projetos'
+      fullPath: '/projetos'
+      preLoaderRoute: typeof ProjetosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demo/arquitetura': {
+      id: '/demo/arquitetura'
+      path: '/demo/arquitetura'
+      fullPath: '/demo/arquitetura'
+      preLoaderRoute: typeof DemoArquiteturaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demo/barbearia': {
+      id: '/demo/barbearia'
+      path: '/demo/barbearia'
+      fullPath: '/demo/barbearia'
+      preLoaderRoute: typeof DemoBarbeariaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demo/gastronomia': {
+      id: '/demo/gastronomia'
+      path: '/demo/gastronomia'
+      fullPath: '/demo/gastronomia'
+      preLoaderRoute: typeof DemoGastronomiaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  BeneficiosRoute: BeneficiosRoute,
+  ComoFuncionaRoute: ComoFuncionaRoute,
+  CriarSiteRoute: CriarSiteRoute,
+  PerguntasFrequentesRoute: PerguntasFrequentesRoute,
+  PrivacidadeRoute: PrivacidadeRoute,
+  ProjetosRoute: ProjetosRoute,
+  DemoArquiteturaRoute: DemoArquiteturaRoute,
+  DemoBarbeariaRoute: DemoBarbeariaRoute,
+  DemoGastronomiaRoute: DemoGastronomiaRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

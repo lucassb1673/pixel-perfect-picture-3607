@@ -9,7 +9,7 @@ import { captureAttribution, track } from '@/lib/analytics';
 export function Brand() {
  return <Link to="/" className="brand" aria-label={`${studioConfig.name}, início`}><span className="brand-symbol" aria-hidden="true"><i/><i/><i/><i/></span><span className="brand-name">{studioConfig.name.toLowerCase()}<span className="brand-dot">.</span></span><span className="brand-descriptor">estúdio<br/>digital</span></Link>;
 }
-export function CreateSiteButton({ children = 'Criar meu site', segment, outline = false }: { children?: ReactNode; segment?: string; outline?: boolean }) {
+export function CreateSiteButton({ children = 'Criar meu site', segment, outline = false }: { children?: ReactNode; segment?: string | undefined; outline?: boolean }) {
  return <Button variant={outline ? 'studioOutline' : 'studio'} size="cta" asChild><Link to="/criar-site" search={segment ? { segmento: segment } : {}} onClick={() => track('primary_cta')}>{children}<ArrowUpRight/></Link></Button>;
 }
 const directMessage = 'Olá! Conheci seu trabalho pelo site e gostaria de conversar sobre um site personalizado para minha empresa.';
