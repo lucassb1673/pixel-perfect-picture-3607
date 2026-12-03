@@ -5,6 +5,9 @@
 
 [build.environment]
   NODE_VERSION = "22"
+  # Only used to prerender HTML at build time. Auto-detecting Netlify changes
+  # the server entry to main.mjs, which Lovable's prerender shim cannot load.
+  NITRO_PRESET = "cloudflare-module"
 
 [[headers]]
   for = "/assets/*"
