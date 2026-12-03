@@ -10,6 +10,16 @@
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
 export default defineConfig({
+  // Pin the build-time server layout: Netlify/Pages auto-detection changes the
+  // entry filename and breaks Lovable's prerender shim. Hosts publish only HTML/assets.
+  nitro: {
+    preset: "cloudflare-module",
+    output: {
+      dir: ".output",
+      publicDir: ".output/public",
+      serverDir: ".output/server",
+    },
+  },
   // GitHub Pages serves this project below /<repository-name>/.
   vite: {
     base: process.env['GITHUB_ACTIONS'] ? "/pixel-perfect-picture-3607/" : "/",
